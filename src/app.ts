@@ -22,7 +22,9 @@ const allowedOrigins = [
   'https://kaaya-prime-realty-next.vercel.app',
   'https://kaaya-realty-prime.vercel.app',
   'https://kaayaprimerealty.com',
-  'http://localhost:3500',
+'https://www.kaayaprimerealty.com',
+'https://admin.kaayaprimerealty.com',  
+'http://localhost:3500',
   '*'
 ];
 
